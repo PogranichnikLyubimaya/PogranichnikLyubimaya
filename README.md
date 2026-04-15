@@ -1,6 +1,6 @@
 ![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=PogranichnikLyubimaya&color=943a56&style=for-the-badge&label=✦)
 <p align="center">
-<img width="500"  alt="Untitled87_20260324115743_optimized_10000" src="https://github.com/user-attachments/assets/d7e7821a-780b-4f3d-a9e3-608c0612c484" />
+  <img width="500" alt="1000004193" src="https://github.com/user-attachments/assets/90e976b5-459b-44f5-9cc6-68876d0722b4" />
 <img width="500" alt="Untitled87_20260324115828_optimized_10000" src="https://github.com/user-attachments/assets/18ce038f-e233-4689-8d4e-8932d63ac772" />
 <p align="center">
   SHE'S SOOOO HOTTTT ART BY @uzziahkarl (Dumpling) 
